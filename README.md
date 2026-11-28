@@ -1,17 +1,40 @@
-# exam_schedule
+# Распоред за испити
 
-A new Flutter project.
+Flutter апликација за прикажување и преглед на распоредот за испити.
 
-## Getting Started
+## Функционалности
 
-This project is a starting point for a Flutter application.
+- Прикажување листа на сите испити.
+- Преглед на детални информации за секој испит.
+- Прикажување на датумот, времето и просторијата за испитот.
+- Сортирање на испитите според датум и време.
+- Разликување на поминатите од претстојните испити.
+- Прикажување на вкупниот број на испити.
 
-A few resources to get you started if this is your first Flutter project:
+## Користени технологии
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- Visual Studio Code
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Слики од апликацијата
+
+Сликите од изгледот на апликацијата се достапни во папката `Screenshots`.
+
+## Стартување на апликацијата
+
+За да ја стартувате апликацијата локално:
+
+1. Клонирајте го GitHub репозиториумот.
+2. Отворете го проектот во Visual Studio Code.
+3. Во терминал извршете ја командата:
+
+```bash
+flutter pub get
+```
+
+4. Стартувајте ја апликацијата со:
+
+```bash
+flutter run
+```
